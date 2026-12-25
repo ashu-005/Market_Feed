@@ -216,6 +216,7 @@ async function updateLiveData() {
                 priceElement.classList.remove("tick-up", "tick-down");
                 void priceElement.offsetWidth;
                 priceElement.classList.add(change.direction === "up" ? "tick-up" : "tick-down");
+            
             }
         }
     });
